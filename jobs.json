@@ -1,7 +1,313 @@
 {
-  "updated": "2026-12-25",
-  "from": "2026-11-26",
+  "updated": "2026-12-26",
+  "from": "2026-11-27",
   "jobs": [
+    {
+      "id": 1226090,
+      "title": "全栈开发实习生（AI工程方向）",
+      "company": "哔哩哔哩",
+      "brand": "哔哩哔哩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://jobs.bilibili.com/campus/positions/31880",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "后端开发",
+      "category_l3": "全栈工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "【2027 届 / 2028 届】本科及以上在读，计算机、软件工程等相关专业优先。",
+      "major_requirement": "计算机、软件工程等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "React 或 Vue 其中一种",
+        "Java",
+        "Spring Boot",
+        "Node.js、Go 等其中一种语言",
+        "MySQL",
+        "基本的 SQL",
+        "索引和事务"
+      ],
+      "posted_at": "2026-12-25T10:01:42",
+      "first_seen_at": "2026-12-25T20:24:23.431252",
+      "last_seen_at": "2026-12-25T20:25:31.636074"
+    },
+    {
+      "id": 1225631,
+      "title": "实习转正-全栈开发实习生（服务端）（苏州）-5463(J12526)",
+      "company": "360",
+      "brand": "360",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12Q7BY3CfjIe4DLTur2ZRmoQ.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://360campus.zhiye.com/intern/detail?jobAdId=ebb6eef1-def5-4c1c-a3c1-4f73caaae596",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "后端开发",
+      "category_l3": "全栈工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "人工智能",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "计算机、软件工程、人工智能等相关专业在读本科 / 硕士，实习不少于 3 个月，每周可到岗 4 天及以上；",
+      "major_requirement": "计算机、软件工程、人工智能等相关专业在读本科 / 硕士",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据结构",
+        "计算机网络",
+        "数据库",
+        "后端语言（Python / Go / Java）",
+        "前端（Vue / React / JS）",
+        "全栈开发意识",
+        "SQL",
+        "Linux 常用命令",
+        "部署、调试服务"
+      ],
+      "posted_at": "2026-12-25T08:56:26",
+      "first_seen_at": "2026-12-25T19:21:03.054602",
+      "last_seen_at": "2026-12-25T19:31:26.887938"
+    },
+    {
+      "id": 1226056,
+      "title": "软件开发实习生（MetaSummer 2027）",
+      "company": "乾象投资",
+      "brand": "乾象投资",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1r3wef3VoMVY1v35okpSUiY.jpg",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/social-recruitment/metabit-trading/26108#/job/a8ebbd99-bf8d-4888-baa4-fbc3bd525c87",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "后端开发",
+      "category_l3": "C/C++",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "软件开发实习生（MetaSummer 2027）",
+      "major_requirement": "海内外知名高校，本科及以上计算机或相关专业学历；",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Linux 环境",
+        "编程能力",
+        "操作系统",
+        "存储系统",
+        "体系结构",
+        "数据库",
+        "分布式系统",
+        "机器学习计算引擎",
+        "编译器后端",
+        "C++",
+        "脚本语言（如 Python 3）"
+      ],
+      "posted_at": "2026-12-25T03:54:05",
+      "first_seen_at": "2026-12-25T20:13:38.121104",
+      "last_seen_at": "2026-12-25T20:14:39.571527"
+    },
+    {
+      "id": 1226191,
+      "title": "日常实习-后端研发实习生-网约车平台公司【MJ021114】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/6bee9f16-c617-4fff-9abf-041a3b7c69ad",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "后端开发",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "2027届在校生",
+      "major_requirement": "本科及以上学历，计算机科学，信息科学等专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "后端开发语言",
+        "Golang",
+        "Java",
+        "问题排查能力",
+        "日志分析",
+        "监控告警相关工具",
+        "AI 编程工具"
+      ],
+      "posted_at": "2026-12-25T02:54:36",
+      "first_seen_at": "2026-12-25T20:40:42.190119",
+      "last_seen_at": "2026-12-25T20:42:22.703076"
+    },
+    {
+      "id": 1226604,
+      "title": "助理软件开发工程师-流程IT部IT运营与服务管理部-合肥",
+      "company": "科大讯飞",
+      "brand": "科大讯飞",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3SYS9t1qB3lo3BWbzb49vwGd.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://iflytek.zhiye.com/social/detail?jobAdId=0132d317-d4f7-4bd3-8f38-cfb968fdc4f4",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "后端开发",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "计算机、软件工程等相关专业本科及以上在读学生，具备扎实的计算机与软件开发基础。",
+      "major_requirement": "计算机、软件工程等相关专业本科及以上在读学生",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unknown",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计算机与软件开发基础",
+        "主流编程语言（如Java、Python或JavaScript）",
+        "面向对象编程思想",
+        "数据库操作与SQL语句"
+      ],
+      "posted_at": "2026-12-25T01:59:34.589036",
+      "first_seen_at": "2026-12-25T21:10:23.780010",
+      "last_seen_at": "2026-12-25T21:11:35.564431"
+    },
     {
       "id": 1224331,
       "title": "AI全栈工程师（测试方向）",
@@ -70,7 +376,7 @@
       ],
       "posted_at": "2026-12-24T01:40:45",
       "first_seen_at": "2026-12-24T20:23:01.493731",
-      "last_seen_at": "2026-12-24T20:24:25.816961"
+      "last_seen_at": "2026-12-25T20:26:45.437870"
     },
     {
       "id": 1224228,
@@ -139,7 +445,7 @@
       ],
       "posted_at": "2026-12-23T21:31:11",
       "first_seen_at": "2026-12-24T20:05:03.393533",
-      "last_seen_at": "2026-12-24T20:07:12.581562"
+      "last_seen_at": "2026-12-25T20:09:01.792282"
     },
     {
       "id": 1224321,
@@ -190,7 +496,7 @@
       ],
       "posted_at": "2026-12-23T19:58:51.021000",
       "first_seen_at": "2026-12-24T20:19:03.216405",
-      "last_seen_at": "2026-12-24T20:21:25.412284"
+      "last_seen_at": "2026-12-25T20:16:22.502722"
     },
     {
       "id": 1225027,
@@ -243,7 +549,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T21:08:23.416844",
-      "last_seen_at": "2026-12-24T21:37:33.254406"
+      "last_seen_at": "2026-12-25T21:03:02.395407"
     },
     {
       "id": 1224396,
@@ -308,7 +614,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T20:26:22.713689",
-      "last_seen_at": "2026-12-24T20:29:29.041306"
+      "last_seen_at": "2026-12-25T20:22:22.827778"
     },
     {
       "id": 1222753,
@@ -365,7 +671,7 @@
       ],
       "posted_at": "2026-12-23T07:32:33",
       "first_seen_at": "2026-12-23T20:40:23.450762",
-      "last_seen_at": "2026-12-24T20:42:23.159979"
+      "last_seen_at": "2026-12-25T20:40:42.190119"
     },
     {
       "id": 1222400,
@@ -465,7 +771,7 @@
       ],
       "posted_at": "2026-12-23T06:48:28",
       "first_seen_at": "2026-12-23T20:01:01.116148",
-      "last_seen_at": "2026-12-24T20:26:39.473024"
+      "last_seen_at": "2026-12-25T20:24:23.431252"
     },
     {
       "id": 1222401,
@@ -530,7 +836,7 @@
       ],
       "posted_at": "2026-12-23T04:05:10",
       "first_seen_at": "2026-12-23T20:01:01.116148",
-      "last_seen_at": "2026-12-24T20:26:39.473024"
+      "last_seen_at": "2026-12-25T20:24:23.431252"
     },
     {
       "id": 1221800,
@@ -602,7 +908,7 @@
       ],
       "posted_at": "2026-12-23T03:13:44.923000",
       "first_seen_at": "2026-12-23T19:16:46.497887",
-      "last_seen_at": "2026-12-24T19:14:45.526813"
+      "last_seen_at": "2026-12-25T19:16:40.539493"
     },
     {
       "id": 1221850,
@@ -662,7 +968,7 @@
       ],
       "posted_at": "2026-12-23T03:11:44.235000",
       "first_seen_at": "2026-12-23T19:21:24.049789",
-      "last_seen_at": "2026-12-24T19:19:06.185195"
+      "last_seen_at": "2026-12-25T19:21:31.273861"
     },
     {
       "id": 1222064,
@@ -718,7 +1024,7 @@
       ],
       "posted_at": "2026-12-23T01:06:21.531000",
       "first_seen_at": "2026-12-23T19:29:26.284548",
-      "last_seen_at": "2026-12-24T19:27:25.972979"
+      "last_seen_at": "2026-12-25T19:29:28.135891"
     },
     {
       "id": 1222936,
@@ -790,7 +1096,7 @@
       ],
       "posted_at": "2026-12-22T18:28:36",
       "first_seen_at": "2026-12-23T20:51:02.061298",
-      "last_seen_at": "2026-12-24T20:26:50.087044"
+      "last_seen_at": "2026-12-25T20:39:07.856870"
     },
     {
       "id": 1222214,
@@ -852,7 +1158,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:46:22.351585",
-      "last_seen_at": "2026-12-24T20:11:02.037060"
+      "last_seen_at": "2026-12-25T20:11:05.469926"
     },
     {
       "id": 1221248,
@@ -902,7 +1208,7 @@
       "skills": [],
       "posted_at": "2026-12-22T09:48:09",
       "first_seen_at": "2026-12-22T21:20:52.759743",
-      "last_seen_at": "2026-12-24T21:18:50.067809"
+      "last_seen_at": "2026-12-25T21:24:25.430911"
     },
     {
       "id": 1220934,
@@ -963,7 +1269,7 @@
       ],
       "posted_at": "2026-12-22T03:09:56",
       "first_seen_at": "2026-12-22T20:44:22.476238",
-      "last_seen_at": "2026-12-24T20:42:23.159979"
+      "last_seen_at": "2026-12-25T20:40:42.190119"
     },
     {
       "id": 1221488,
@@ -1066,7 +1372,7 @@
       ],
       "posted_at": "2026-12-22T02:18:39",
       "first_seen_at": "2026-12-22T22:38:22.495141",
-      "last_seen_at": "2026-12-24T22:42:22.446265"
+      "last_seen_at": "2026-12-25T22:42:22.287058"
     },
     {
       "id": 1220732,
@@ -1129,7 +1435,7 @@
       ],
       "posted_at": "2026-12-22T02:06:51",
       "first_seen_at": "2026-12-22T20:27:18.934545",
-      "last_seen_at": "2026-12-24T20:26:50.087044"
+      "last_seen_at": "2026-12-25T20:39:07.856870"
     },
     {
       "id": 1219691,
@@ -1185,7 +1491,7 @@
       ],
       "posted_at": "2026-12-22T01:07:34",
       "first_seen_at": "2026-12-22T19:06:59.087338",
-      "last_seen_at": "2026-12-24T20:45:01.091186"
+      "last_seen_at": "2026-12-25T21:00:25.434034"
     },
     {
       "id": 1219996,
@@ -1241,7 +1547,7 @@
       ],
       "posted_at": "2026-12-21T23:45:43.523000",
       "first_seen_at": "2026-12-22T19:20:07.545003",
-      "last_seen_at": "2026-12-24T19:20:03.138256"
+      "last_seen_at": "2026-12-25T19:22:06.590473"
     },
     {
       "id": 1219945,
@@ -1296,7 +1602,7 @@
       ],
       "posted_at": "2026-12-21T23:45:43.523000",
       "first_seen_at": "2026-12-22T19:19:32.875833",
-      "last_seen_at": "2026-12-24T19:19:29.780539"
+      "last_seen_at": "2026-12-25T19:21:32.025801"
     },
     {
       "id": 1219936,
@@ -1353,7 +1659,7 @@
       ],
       "posted_at": "2026-12-21T23:45:43.523000",
       "first_seen_at": "2026-12-22T19:19:30.695335",
-      "last_seen_at": "2026-12-24T19:19:27.980331"
+      "last_seen_at": "2026-12-25T19:21:30.304508"
     },
     {
       "id": 1219824,
@@ -1429,7 +1735,7 @@
       ],
       "posted_at": "2026-12-21T19:31:23.017000",
       "first_seen_at": "2026-12-22T19:12:42.090862",
-      "last_seen_at": "2026-12-24T19:14:45.526813"
+      "last_seen_at": "2026-12-25T19:16:40.539493"
     },
     {
       "id": 1220645,
@@ -1491,7 +1797,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T20:21:01.748749",
-      "last_seen_at": "2026-12-24T20:26:22.713689"
+      "last_seen_at": "2026-12-25T20:22:22.827778"
     },
     {
       "id": 1220640,
@@ -1547,7 +1853,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T20:21:01.748749",
-      "last_seen_at": "2026-12-24T20:26:22.713689"
+      "last_seen_at": "2026-12-25T20:22:22.827778"
     },
     {
       "id": 1219840,
@@ -1605,7 +1911,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:10:40.145156",
-      "last_seen_at": "2026-12-24T19:10:47.735330"
+      "last_seen_at": "2026-12-25T19:09:24.377118"
     },
     {
       "id": 1217407,
@@ -1676,7 +1982,7 @@
       ],
       "posted_at": "2026-12-21T08:13:31",
       "first_seen_at": "2026-12-21T19:09:44.976616",
-      "last_seen_at": "2026-12-24T19:47:56.776111"
+      "last_seen_at": "2026-12-25T19:10:53.188686"
     },
     {
       "id": 1218988,
@@ -1749,7 +2055,7 @@
       ],
       "posted_at": "2026-12-21T02:08:39",
       "first_seen_at": "2026-12-21T21:00:53.763075",
-      "last_seen_at": "2026-12-24T20:56:42.168956"
+      "last_seen_at": "2026-12-25T20:56:26.946372"
     },
     {
       "id": 1218514,
@@ -1830,7 +2136,7 @@
       ],
       "posted_at": "2026-12-21T01:41:45",
       "first_seen_at": "2026-12-21T20:35:14.272639",
-      "last_seen_at": "2026-12-24T20:45:01.091186"
+      "last_seen_at": "2026-12-25T21:00:25.434034"
     },
     {
       "id": 1218515,
@@ -1883,7 +2189,7 @@
       ],
       "posted_at": "2026-12-21T01:39:26",
       "first_seen_at": "2026-12-21T20:35:14.272639",
-      "last_seen_at": "2026-12-24T20:45:01.091186"
+      "last_seen_at": "2026-12-25T21:00:25.434034"
     },
     {
       "id": 1217452,
@@ -1947,7 +2253,7 @@
       ],
       "posted_at": "2026-12-20T23:37:01.090000",
       "first_seen_at": "2026-12-21T19:10:16.289244",
-      "last_seen_at": "2026-12-24T19:14:45.526813"
+      "last_seen_at": "2026-12-25T19:16:40.539493"
     },
     {
       "id": 1217459,
@@ -2036,7 +2342,7 @@
       ],
       "posted_at": "2026-12-20T20:40:38.802000",
       "first_seen_at": "2026-12-21T19:10:16.289244",
-      "last_seen_at": "2026-12-24T19:14:45.526813"
+      "last_seen_at": "2026-12-25T19:16:40.539493"
     },
     {
       "id": 1217687,
@@ -2105,7 +2411,7 @@
       ],
       "posted_at": "2026-12-20T19:48:28.345000",
       "first_seen_at": "2026-12-21T19:21:35.789729",
-      "last_seen_at": "2026-12-24T19:19:29.780539"
+      "last_seen_at": "2026-12-25T19:21:32.025801"
     },
     {
       "id": 1218385,
@@ -2162,11 +2468,11 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:14:58.562681",
-      "last_seen_at": "2026-12-24T20:26:22.713689"
+      "last_seen_at": "2026-12-25T20:22:22.827778"
     },
     {
       "id": 1216558,
-      "title": "车载安卓应用软件开发实习生_XC",
+      "title": "车载安卓应用软件开发实习生-XC",
       "company": "博世集团",
       "brand": "博世",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
@@ -2225,7 +2531,77 @@
       ],
       "posted_at": "2026-12-18T12:50:20",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-24T21:16:58.161754"
+      "last_seen_at": "2026-12-25T21:21:24.563987"
+    },
+    {
+      "id": 1216556,
+      "title": "AI安全软件开发实习生-XC",
+      "company": "博世集团",
+      "brand": "博世",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/e8f95df8-7dfb-4996-9c9e-141f6a2e887f",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "后端开发",
+      "category_l3": "C/C++",
+      "education_min": "master",
+      "years_min": 3,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "3_5",
+      "experience_requirement": "具有 3 年及以上软件安全、嵌入式安全或安全软件开发经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C/C++",
+        "Python、Bash 等脚本语言",
+        "AI/机器学习系统的安全原理及常见攻击方式，包括对抗性攻击、数据投毒、模型完整性攻击、提示词注入及 AI 应用安全漏洞等",
+        "大语言模型（LLM）、AI Agent、RAG 检索增强生成及 AI 工具调用等应用架构中的安全风险",
+        "安全启动",
+        "安全刷写",
+        "接口保护",
+        "安全存储",
+        "访问控制",
+        "安全车载通信",
+        "TLS",
+        "常见密码算法及其应用",
+        "硬件安全模块（HSM）",
+        "可信执行环境（TEE/TrustZone）",
+        "漏洞分析",
+        "威胁建模",
+        "安全编码",
+        "静态代码分析",
+        "安全验证",
+        "英语听说读写流利"
+      ],
+      "posted_at": "2026-12-18T12:50:20",
+      "first_seen_at": "2026-12-18T21:22:01.017928",
+      "last_seen_at": "2026-12-25T21:23:14.860089"
     },
     {
       "id": 1216381,
@@ -2282,7 +2658,7 @@
       ],
       "posted_at": "2026-12-17T19:03:22",
       "first_seen_at": "2026-12-18T21:02:23.998008",
-      "last_seen_at": "2026-12-24T20:39:01.987729"
+      "last_seen_at": "2026-12-25T21:04:23.313657"
     },
     {
       "id": 1215356,
@@ -2340,7 +2716,7 @@
       ],
       "posted_at": "2026-12-17T18:55:07.358000",
       "first_seen_at": "2026-12-18T19:21:28.532099",
-      "last_seen_at": "2026-12-24T19:19:29.780539"
+      "last_seen_at": "2026-12-25T19:21:32.025801"
     },
     {
       "id": 1216005,
@@ -2396,7 +2772,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:26:35.755973",
-      "last_seen_at": "2026-12-24T20:26:22.713689"
+      "last_seen_at": "2026-12-25T20:22:22.827778"
     },
     {
       "id": 1213894,
@@ -2453,7 +2829,7 @@
       ],
       "posted_at": "2026-12-17T01:28:25",
       "first_seen_at": "2026-12-17T19:30:21.047604",
-      "last_seen_at": "2026-12-24T20:21:01.386615"
+      "last_seen_at": "2026-12-25T20:18:54.797633"
     },
     {
       "id": 1213963,
@@ -2517,7 +2893,7 @@
       ],
       "posted_at": "2026-12-17T01:13:13",
       "first_seen_at": "2026-12-17T19:35:14.967514",
-      "last_seen_at": "2026-12-24T20:45:01.091186"
+      "last_seen_at": "2026-12-25T21:00:25.434034"
     },
     {
       "id": 1213966,
@@ -2575,7 +2951,7 @@
       ],
       "posted_at": "2026-12-16T22:40:54",
       "first_seen_at": "2026-12-17T19:35:14.967514",
-      "last_seen_at": "2026-12-24T20:45:01.091186"
+      "last_seen_at": "2026-12-25T21:00:25.434034"
     },
     {
       "id": 1214696,
@@ -2644,7 +3020,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T20:55:06.774437",
-      "last_seen_at": "2026-12-24T21:10:25.337317"
+      "last_seen_at": "2026-12-25T20:57:12.066283"
     },
     {
       "id": 1212078,
@@ -2703,7 +3079,7 @@
       ],
       "posted_at": "2026-12-16T02:07:10",
       "first_seen_at": "2026-12-16T20:27:10.089005",
-      "last_seen_at": "2026-12-24T20:30:43.221052"
+      "last_seen_at": "2026-12-25T21:04:24.298670"
     },
     {
       "id": 1212475,
@@ -2761,7 +3137,7 @@
       ],
       "posted_at": "2026-12-15T18:56:21",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-24T20:39:01.987729"
+      "last_seen_at": "2026-12-25T21:04:23.313657"
     },
     {
       "id": 1210117,
@@ -2820,7 +3196,7 @@
       ],
       "posted_at": "2026-12-15T06:50:59",
       "first_seen_at": "2026-12-15T20:45:48.694901",
-      "last_seen_at": "2026-12-24T20:41:40.836548"
+      "last_seen_at": "2026-12-25T20:38:25.691229"
     },
     {
       "id": 1209335,
@@ -2889,7 +3265,7 @@
       ],
       "posted_at": "2026-12-15T03:03:10.751000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-24T19:23:55.567404"
+      "last_seen_at": "2026-12-25T19:25:51.533133"
     },
     {
       "id": 1210049,
@@ -2955,7 +3331,7 @@
       ],
       "posted_at": "2026-12-15T00:24:41",
       "first_seen_at": "2026-12-15T20:42:38.311951",
-      "last_seen_at": "2026-12-24T20:39:01.987729"
+      "last_seen_at": "2026-12-25T21:04:23.313657"
     },
     {
       "id": 1215763,
@@ -3014,7 +3390,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-18T19:50:19.659257",
-      "last_seen_at": "2026-12-24T19:40:34.054743"
+      "last_seen_at": "2026-12-25T20:26:53.122958"
     },
     {
       "id": 1207673,
@@ -3074,7 +3450,7 @@
       ],
       "posted_at": "2026-12-14T07:38:12",
       "first_seen_at": "2026-12-14T20:58:36.327268",
-      "last_seen_at": "2026-12-24T20:42:23.159979"
+      "last_seen_at": "2026-12-25T20:40:42.190119"
     },
     {
       "id": 1207676,
@@ -3134,7 +3510,7 @@
       ],
       "posted_at": "2026-12-14T02:59:48",
       "first_seen_at": "2026-12-14T20:58:36.327268",
-      "last_seen_at": "2026-12-24T20:42:23.159979"
+      "last_seen_at": "2026-12-25T20:40:42.190119"
     },
     {
       "id": 1216228,
@@ -3187,7 +3563,7 @@
       ],
       "posted_at": "2026-12-14T02:26:23",
       "first_seen_at": "2026-12-18T20:53:30.971728",
-      "last_seen_at": "2026-12-24T20:56:42.168956"
+      "last_seen_at": "2026-12-25T20:56:26.946372"
     },
     {
       "id": 1206551,
@@ -3248,7 +3624,7 @@
       ],
       "posted_at": "2026-12-13T19:28:21.912000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-24T19:14:45.526813"
+      "last_seen_at": "2026-12-25T19:16:40.539493"
     },
     {
       "id": 1204971,
@@ -3307,7 +3683,7 @@
       "skills": [],
       "posted_at": "2026-12-11T06:24:38",
       "first_seen_at": "2026-12-11T20:43:02.195862",
-      "last_seen_at": "2026-12-24T20:06:40.167517"
+      "last_seen_at": "2026-12-25T20:07:40.082570"
     },
     {
       "id": 1204215,
@@ -3365,7 +3741,7 @@
       ],
       "posted_at": "2026-12-11T00:01:39.733000",
       "first_seen_at": "2026-12-11T19:28:38.239026",
-      "last_seen_at": "2026-12-24T19:19:06.185195"
+      "last_seen_at": "2026-12-25T19:21:31.273861"
     },
     {
       "id": 1203879,
@@ -3434,7 +3810,7 @@
       ],
       "posted_at": "2026-12-10T18:44:51",
       "first_seen_at": "2026-12-11T19:01:50.873281",
-      "last_seen_at": "2026-12-24T20:05:03.393533"
+      "last_seen_at": "2026-12-25T20:09:01.792282"
     },
     {
       "id": 1205091,
@@ -3480,7 +3856,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-24T20:26:58.931908"
+      "last_seen_at": "2026-12-25T21:16:21.990969"
     },
     {
       "id": 1205728,
@@ -3545,7 +3921,71 @@
       ],
       "posted_at": "2026-12-10T08:46:50",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-24T21:56:35.644736"
+      "last_seen_at": "2026-12-25T21:58:04.887537"
+    },
+    {
+      "id": 1200912,
+      "title": "协同办公项目研发实习生",
+      "company": "华侨城集团有限公司",
+      "brand": "华侨城集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gxeVeThEIQ4hTDQQYd3Ik.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230646658289894316",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "后端开发",
+      "category_l3": "其他后端开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "计算机类",
+        "软件工程",
+        "信息管理与信息系统",
+        "大数据管理与应用"
+      ],
+      "graduation_requirement": "本科及以上在读",
+      "major_requirement": "本科及以上在读，计算机、软件工程、信息管理、大数据等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 2000,
+      "salary_max": 3000,
+      "skills": [
+        "后端语言(Java/Go/Python/PHP)",
+        "常用框架",
+        "Spring Boot、MySQL和Git的基本使用",
+        "RESTful接口规范",
+        "基础SQL语句",
+        "数据标准、数据质量、元数据与主数据的基本概念",
+        "技术方案",
+        "接口文档"
+      ],
+      "posted_at": "2026-12-08T16:00:00",
+      "first_seen_at": "2026-12-09T21:07:16.011474",
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1197751,
@@ -3607,7 +4047,7 @@
       ],
       "posted_at": "2026-12-08T01:52:10",
       "first_seen_at": "2026-12-08T20:19:32.420785",
-      "last_seen_at": "2026-12-24T20:26:50.087044"
+      "last_seen_at": "2026-12-25T20:39:07.856870"
     },
     {
       "id": 1196964,
@@ -3674,7 +4114,7 @@
       ],
       "posted_at": "2026-12-08T01:44:57.427000",
       "first_seen_at": "2026-12-08T19:28:52.372103",
-      "last_seen_at": "2026-12-24T19:17:05.161297"
+      "last_seen_at": "2026-12-25T19:19:01.186153"
     },
     {
       "id": 1197010,
@@ -3735,72 +4175,7 @@
       ],
       "posted_at": "2026-12-08T00:16:58.523000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-24T19:19:06.185195"
-    },
-    {
-      "id": 1195655,
-      "title": "日常实习-后端研发实习生-CTO【MJ020979】",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/f887db2b-4601-4284-9c8a-01d48dc347e8",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "后端开发",
-      "category_l3": "其他后端开发",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "计算机或相关专业本科学历以上，可连续实习3个月以上，每周可以实习至少4天",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "java",
-        "python",
-        "go",
-        "linux操作系统和常用命令",
-        "SQL语句功底",
-        "mysql、Oracle等主流数据库",
-        "数据库级优化",
-        "redis",
-        "消息队列等常用开源项目",
-        "ai coding等工具"
-      ],
-      "posted_at": "2026-12-07T08:14:16",
-      "first_seen_at": "2026-12-07T20:43:51.541776",
-      "last_seen_at": "2026-12-24T20:42:23.159979"
+      "last_seen_at": "2026-12-25T19:21:31.273861"
     },
     {
       "id": 1196220,
@@ -3864,7 +4239,7 @@
       ],
       "posted_at": "2026-12-07T00:10:58",
       "first_seen_at": "2026-12-07T21:15:58.250482",
-      "last_seen_at": "2026-12-24T20:39:01.987729"
+      "last_seen_at": "2026-12-25T21:04:23.313657"
     },
     {
       "id": 1194774,
@@ -3930,7 +4305,7 @@
       ],
       "posted_at": "2026-12-06T20:57:21.547000",
       "first_seen_at": "2026-12-07T19:29:47.714444",
-      "last_seen_at": "2026-12-24T19:19:37.025863"
+      "last_seen_at": "2026-12-25T19:21:40.097605"
     },
     {
       "id": 1194709,
@@ -3996,7 +4371,7 @@
       ],
       "posted_at": "2026-12-06T20:57:21.547000",
       "first_seen_at": "2026-12-07T19:28:52.906162",
-      "last_seen_at": "2026-12-24T19:17:05.161297"
+      "last_seen_at": "2026-12-25T19:19:01.186153"
     },
     {
       "id": 1195350,
@@ -4055,7 +4430,7 @@
       ],
       "posted_at": "2026-12-06T18:16:07",
       "first_seen_at": "2026-12-07T20:13:51.936461",
-      "last_seen_at": "2026-12-24T20:26:50.087044"
+      "last_seen_at": "2026-12-25T20:39:07.856870"
     },
     {
       "id": 1196070,
@@ -4118,7 +4493,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T21:04:35.428653",
-      "last_seen_at": "2026-12-24T20:45:01.823697"
+      "last_seen_at": "2026-12-25T20:59:03.912894"
     },
     {
       "id": 1195250,
@@ -4169,7 +4544,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:10:52.129536",
-      "last_seen_at": "2026-12-24T20:11:02.037060"
+      "last_seen_at": "2026-12-25T20:11:05.469926"
     },
     {
       "id": 1195249,
@@ -4229,7 +4604,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:10:52.129536",
-      "last_seen_at": "2026-12-24T20:11:02.037060"
+      "last_seen_at": "2026-12-25T20:11:05.469926"
     },
     {
       "id": 1192632,
@@ -4293,7 +4668,7 @@
       ],
       "posted_at": "2026-12-04T11:34:19",
       "first_seen_at": "2026-12-04T20:21:56.368967",
-      "last_seen_at": "2026-12-24T20:26:39.473024"
+      "last_seen_at": "2026-12-25T20:24:23.431252"
     },
     {
       "id": 1193039,
@@ -4344,67 +4719,7 @@
       ],
       "posted_at": "2026-12-04T09:59:46",
       "first_seen_at": "2026-12-04T20:46:02.116284",
-      "last_seen_at": "2026-12-24T19:53:01.230359"
-    },
-    {
-      "id": 1192491,
-      "title": "后端开发技术类实习生_移动事业部",
-      "company": "亚信科技",
-      "brand": "亚信科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49S4grkfLqz32Fu4Z3FdKdo.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://xin.asiainfo.com:19583/webapps/ai-hr-tam-office-web/isLogin/job-details/71478",
-      "status": "open",
-      "cities": [
-        "银川"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "宁夏",
-          "city": "银川"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "后端开发",
-      "category_l3": "Java",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "电子信息类",
-        "通信工程",
-        "计算机类"
-      ],
-      "graduation_requirement": "【重要】必须为2027届应届毕业生",
-      "major_requirement": "本科及以上学历，通信、计算机、电子信息等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "工作经验：不限",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "软件工程理论和基础编程理论",
-        "SQL语句编写",
-        "java编程",
-        "JS开发"
-      ],
-      "posted_at": "2026-12-03T23:08:07",
-      "first_seen_at": "2026-12-04T20:07:51.401476",
-      "last_seen_at": "2026-12-24T20:21:01.386615"
+      "last_seen_at": "2026-12-25T19:53:11.692770"
     },
     {
       "id": 1185652,
@@ -4472,7 +4787,7 @@
       ],
       "posted_at": "2026-12-03T02:28:45.452000",
       "first_seen_at": "2026-12-03T16:29:29.959309",
-      "last_seen_at": "2026-12-24T19:19:06.185195"
+      "last_seen_at": "2026-12-25T19:21:31.273861"
     },
     {
       "id": 1190594,
@@ -4541,7 +4856,7 @@
       ],
       "posted_at": "2026-12-02T21:30:33",
       "first_seen_at": "2026-12-03T18:49:02.253326",
-      "last_seen_at": "2026-12-24T20:39:01.987729"
+      "last_seen_at": "2026-12-25T21:04:23.313657"
     },
     {
       "id": 1187441,
@@ -4609,7 +4924,7 @@
       ],
       "posted_at": "2026-12-02T21:30:33",
       "first_seen_at": "2026-12-03T17:34:51.271697",
-      "last_seen_at": "2026-12-24T20:56:24.228235"
+      "last_seen_at": "2026-12-25T19:49:18.222724"
     },
     {
       "id": 1187642,
@@ -4668,7 +4983,7 @@
       ],
       "posted_at": "2026-12-02T19:38:18",
       "first_seen_at": "2026-12-03T17:43:51.251350",
-      "last_seen_at": "2026-12-24T20:21:01.386615"
+      "last_seen_at": "2026-12-25T20:18:54.797633"
     },
     {
       "id": 1187443,
@@ -4726,7 +5041,7 @@
       ],
       "posted_at": "2026-12-02T19:01:05",
       "first_seen_at": "2026-12-03T17:34:51.271697",
-      "last_seen_at": "2026-12-24T20:56:24.228235"
+      "last_seen_at": "2026-12-25T19:49:18.222724"
     },
     {
       "id": 1187643,
@@ -4784,7 +5099,7 @@
       ],
       "posted_at": "2026-12-02T07:19:12",
       "first_seen_at": "2026-12-03T17:44:55.010571",
-      "last_seen_at": "2026-12-24T21:24:45.924688"
+      "last_seen_at": "2026-12-25T20:59:11.373631"
     },
     {
       "id": 1186190,
@@ -4843,7 +5158,7 @@
       ],
       "posted_at": "2026-12-01T03:27:22.820000",
       "first_seen_at": "2026-12-03T16:37:52.107582",
-      "last_seen_at": "2026-12-24T19:37:01.652012"
+      "last_seen_at": "2026-12-25T19:29:08.690114"
     },
     {
       "id": 1187636,
@@ -4899,7 +5214,7 @@
       ],
       "posted_at": "2026-12-01T00:31:47",
       "first_seen_at": "2026-12-03T17:43:51.251350",
-      "last_seen_at": "2026-12-24T20:21:01.386615"
+      "last_seen_at": "2026-12-25T20:18:54.797633"
     },
     {
       "id": 1181739,
@@ -4969,7 +5284,7 @@
       ],
       "posted_at": "2026-11-30T05:45:36",
       "first_seen_at": "2026-11-30T19:44:57.271124",
-      "last_seen_at": "2026-12-24T20:21:01.386615"
+      "last_seen_at": "2026-12-25T20:18:54.797633"
     },
     {
       "id": 1181299,
@@ -5023,7 +5338,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:15:22.755018",
-      "last_seen_at": "2026-12-24T20:54:23.811002"
+      "last_seen_at": "2026-12-25T20:54:36.609220"
     },
     {
       "id": 1181209,
@@ -5086,119 +5401,7 @@
       "skills": [],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:12:08.774873",
-      "last_seen_at": "2026-12-24T21:10:25.337317"
-    },
-    {
-      "id": 1176141,
-      "title": "两轮创新场景研发实习生(J21912)",
-      "company": "哈啰出行",
-      "brand": "哈啰出行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4hY7KR3WY5zN2puzaP4dng8n.webp",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://hellobike.zhiye.com/social/detail?jobAdId=7028bc42-9fec-4baa-bb33-472f1c85525a",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "后端开发",
-      "category_l3": "全栈工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": "27 届本科及以上学历，计算机、软件等相关专业优先，计算机基础能力扎实；",
-      "major_requirement": "计算机、软件等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "计算机基础能力",
-        "java/python/go 等其中至少一种语言",
-        "AI",
-        "常见大模型及其原理"
-      ],
-      "posted_at": "2026-11-26T11:47:05",
-      "first_seen_at": "2026-11-26T22:24:03.401002",
-      "last_seen_at": "2026-12-24T21:34:26.745122"
-    },
-    {
-      "id": 1174343,
-      "title": "【2026实习】组织发展专员",
-      "company": "长川科技",
-      "brand": "长川科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/22a5zpUnzYq2yh1IQ1JZFyE.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "http://hrm-out.hzcctech.com:8083/RedseaPlatform/zhaopin/zpChannelQrCode/officePage.mob?detailRequestId=40edaa75-93f1-4f52-b8db-e53502a568d3&jumpPageId=detail&recruitWay=4&rootId=hzcctech",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "前端/移动开发",
-      "category_l3": null,
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "workbuddy等软件",
-        "相关软件或者小程序的经验"
-      ],
-      "posted_at": "2026-11-26T00:00:00",
-      "first_seen_at": "2026-11-26T19:15:47.845657",
-      "last_seen_at": "2026-12-24T20:54:23.811002"
+      "last_seen_at": "2026-12-25T20:57:12.066283"
     }
   ]
 }
