@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的软件开发方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **86** 个，每天自动更新。
 
-最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -70,12 +70,10 @@
 | **Momenta** | **[后端开发实习生（自动驾驶训练平台中后台）](https://jinliqiuzhi.com/jobs/1217687.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京、苏州 | 2026-12-21 | — |
 | **百度** | **[模型推理架构研发实习（J107646）](https://jinliqiuzhi.com/jobs/1218385.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 上海 | 2026-12-21 | — |
 | **博世** | **[AI安全软件开发实习生-XC](https://jinliqiuzhi.com/jobs/1216556.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 苏州 | 2026-12-18 | — |
-| **Momenta** | **[全栈开发工程师](https://jinliqiuzhi.com/jobs/1215356.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 上海 | 2026-12-18 | — |
 | **百度** | **[GPU算力平台研发实习生（J107551）](https://jinliqiuzhi.com/jobs/1216005.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-18 | — |
 | **亚信科技** | **[后端开发技术类实习生_运营商服务事业群](https://jinliqiuzhi.com/jobs/1213894.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 成都 | 2026-12-17 | — |
 | **快手** | **[商业化广告开发实习生-【海外】](https://jinliqiuzhi.com/jobs/1213966.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-17 | — |
 | **中国平安** | **[AI Agent后端开发实习生](https://jinliqiuzhi.com/jobs/1212078.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 深圳 | 2026-12-16 | — |
-| **网易** | **[服务端开发实习生](https://jinliqiuzhi.com/jobs/1212475.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 杭州 | 2026-12-16 | — |
 | **Volvo Cars** | **[Digital Software Developer Intern / 数字化开发实习生](https://jinliqiuzhi.com/jobs/1210117.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 上海 | 2026-12-15 | — |
 | **蔚来** | **[冬季实习-AI软件研发工程师（工业化&供应链领域）](https://jinliqiuzhi.com/jobs/1209335.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 上海、合肥 | 2026-12-15 | — |
 | **网易** | **[游戏服务器架构开发实习生](https://jinliqiuzhi.com/jobs/1210049.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 上海 | 2026-12-15 | — |
@@ -98,10 +96,12 @@
 | **Amazon Holding Company Limited** | **[Software Development Engineer Intern - 2027, Shanghai](https://jinliqiuzhi.com/jobs/1195250.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | — | 2026-12-07 | — |
 | ↳ | **[Software Development Engineer Intern - 2027, Shenzhen](https://jinliqiuzhi.com/jobs/1195249.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 深圳 | 2026-12-07 | — |
 | **月之暗面** | **[Kimi Agent Intern ｜ Product Infra及Harness方向实习生](https://jinliqiuzhi.com/jobs/1193039.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | — | 2026-12-04 | — |
+| **Momenta** | **[后端开发实习生(分布式计算与模型推理方向)](https://jinliqiuzhi.com/jobs/1192116.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-04 | — |
 | **小米** | **[后端开发实习生-2027届](https://jinliqiuzhi.com/jobs/1185652.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 南京 | 2026-12-03 | — |
 | **网易** | **[广告技术开发实习生](https://jinliqiuzhi.com/jobs/1190594.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 杭州 | 2026-12-03 | — |
 | **网易云音乐** | **[广告技术开发实习生](https://jinliqiuzhi.com/jobs/1187441.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 杭州 | 2026-12-03 | — |
 | **亚信科技** | **[后端开发技术类实习生_移动事业部](https://jinliqiuzhi.com/jobs/1187642.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 武汉 | 2026-12-03 | — |
+| **网易** | **[推荐系统开发实习生](https://jinliqiuzhi.com/jobs/1190613.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 杭州 | 2026-12-03 | — |
 | **网易云音乐** | **[推荐系统开发实习生](https://jinliqiuzhi.com/jobs/1187443.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 杭州 | 2026-12-03 | — |
 | **亚信科技** | **[后端开发技术类实习生_移动事业部](https://jinliqiuzhi.com/jobs/1187636.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 杭州 | 2026-12-01 | — |
 | ↳ | **[后端开发技术类实习生_联通事业部](https://jinliqiuzhi.com/jobs/1181739.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 长春 | 2026-11-30 | — |
