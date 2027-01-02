@@ -1,8 +1,8 @@
 # 2027 软件开发实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的软件开发方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **85** 个，每天自动更新。
+最近 30 天企业官网新发布的软件开发方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **84** 个，每天自动更新。
 
-最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-02**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>85</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/backend.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_software-engineer_internship">锦鲤求职 · 软件开发实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>84</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/backend.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_software-engineer_internship">锦鲤求职 · 软件开发实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/backend.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_software-engineer_internship">
@@ -30,7 +30,7 @@
 
 ## 目录
 
-- [后端开发](#后端开发)（73）
+- [后端开发](#后端开发)（72）
 - [前端/移动开发](#前端移动开发)（12）
 
 ## 后端开发
@@ -109,7 +109,6 @@
 | ↳ | **[Software Development Engineer Intern - 2027, Shenzhen](https://jinliqiuzhi.com/jobs/1195249.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 深圳 | 2026-12-07 | — |
 | **月之暗面** | **[Kimi Agent Intern ｜ Product Infra及Harness方向实习生](https://jinliqiuzhi.com/jobs/1193039.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | — | 2026-12-04 | — |
 | **Momenta** | **[后端开发实习生(分布式计算与模型推理方向)](https://jinliqiuzhi.com/jobs/1192116.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-04 | — |
-| **小米** | **[后端开发实习生-2027届](https://jinliqiuzhi.com/jobs/1185652.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 南京 | 2026-12-03 | — |
 
 ## 前端/移动开发
 
